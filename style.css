@@ -1,0 +1,49 @@
+body {
+    font-family: Arial,sans-serif,bold;
+    margin:30px;
+    background-color:#ffe5ec;
+}
+.heading {
+    text-align: center;
+    margin-bottom:35px;
+    font-size:22px;
+}
+table {
+    border-collapse:separate;
+    width:100%;
+    text-align:center;
+}
+th, td {
+    border: 3px solid rgb(43, 46, 92);
+    padding:15px;
+}
+thead {
+    background-color: #ffffff;
+    font-weight:700;
+}
+td[colspan] {
+    background-color:#fbf1f1;
+}
+.heading2{
+    font-size:21px;
+    font-family: bold;
+}
+.heading1{
+    font-size: 21px;
+}
+.lunch{
+    font-size: 43px;
+}
+.hon1{
+    background-color: rgb(180, 180, 180);
+}
+.hon2{
+    background-color: rgb(180, 180, 180);
+}
+.hon3{
+    background-color: rgb(180, 180, 180);
+}
+.hon4{
+    background-color: rgb(180, 180, 180);
+}
+
